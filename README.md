@@ -52,7 +52,7 @@ With a precision touchpad, slide three fingers to move along the canvas and pinc
 
 ![A window pinned to the right, while the rest of the canvas slides past](images/pinned.png)
 
-<img src="images/settings.png" width="640" alt="The settings">
+![The settings](images/settings.png)
 
 ## Good to know
 
