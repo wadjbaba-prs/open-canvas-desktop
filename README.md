@@ -49,6 +49,7 @@ With a precision touchpad, slide three fingers to move along the canvas and pinc
 - **Rules per app**: which apps join the canvas, and whether they open floating, in full screen, at a set width or next to a particular app.
 - **Shows who needs you**: the side where a window asks for attention lights up softly.
 - **Your own shortcuts and gestures**, in the settings.
+- **Your wallpaper behind it all**: choose how soft it looks, and how much white or black lies over it.
 
 ![A window pinned to the right, while the rest of the canvas slides past](images/pinned.png)
 
